@@ -8,7 +8,7 @@
 | - | - |
 |Full Name      |Hoang Manh Khiem (KProtect/Skromnyy)|
 |Location           | Ha Noi Capital, Viet Nam|
-|Profession     | SA Junior & AI Engineer |
+|Profession     | SA & AI Engineer |
 |University |    University of Transport and Communications|
 |Specialization         |    High quality information technology|
 | | |
